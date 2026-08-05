@@ -40,7 +40,7 @@ Welcome to my GitHub profile!
 
 I am currently in my **final year of the Double Degree in Mathematics and Statistics** at the **University of Seville** (Spain). I have a strong quantitative background focused on applying mathematical rigor and statistical inference to data-driven problems and software engineering.
 
-Currently working on **Database Systems** while actively building my portfolio toward **Machine Learning**, **Data Science**, and **Predictive Modeling**.
+I have worked on **Database Systems** and currently I am actively building my portfolio toward **Machine Learning**, **Data Science**, and **Predictive Modeling**.
 
 ---
 
