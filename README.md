@@ -10,14 +10,15 @@
 
 Actualmente me encuentro en el **último año del Doble Grado en Matemáticas y Estadística** en la **Universidad de Sevilla**. Mi objetivo principal es aplicar el rigor matemático y la inferencia estadística al ámbito tecnológico para extraer valor de los datos y construir soluciones eficientes.
 
-He trabajado en proyectos de **Arquitectura de Bases de Datos** (SQL y NoSQL) y estoy orientando mi carrera profesional hacia el **Machine Learning**, la **Ciencia de Datos** y la **Modelización Predictiva**.
+He trabajado en proyectos de **Arquitectura de Bases de Datos** (SQL y NoSQL) y estoy orientando mi carrera profesional hacia el **Machine Learning** y la **Ciencia de Datos**.
+
 
 ---
 
 ## 💻 Mis Proyectos
 
 * 📂 **[dbproject](https://github.com/miguel-dsm/dbproject):** Sistema de gestión de bases de datos relacionales (MySQL/Access) y no relacionales (MongoDB) integrado con un servidor Backend en Node.js y Express.
-* 🔮 **Próximamente:** Proyectos enfocados en aprendizaje automático, análisis exploratorio de datos (EDA), modelos predictivos y visualización con Python (`scikit-learn`, `pandas`, `numpy`) y R.
+* 🔮 **Próximamente:** Proyectos enfocados en aprendizaje automático, modelos predictivos y visualización con Python (`scikit-learn`, `pandas`, `numpy`) y R.
 
 ---
 
@@ -47,7 +48,7 @@ I have worked on **Database Systems** and currently I am actively building my po
 ## 💻 Projects
 
 * 📂 **[dbproject](https://github.com/miguel-dsm/dbproject):** A full-stack database management system integrating both Relational (SQL) and Non-Relational (NoSQL) databases powered by Node.js and Express.
-* 🔮 **Upcoming Projects:** End-to-end Machine Learning pipelines, Exploratory Data Analysis (EDA), and statistical modeling repositories using Python (`scikit-learn`, `pandas`, `numpy`) and R.
+* 🔮 **Upcoming Projects:** End-to-end Machine Learning pipelines and statistical modeling repositories using Python (`scikit-learn`, `pandas`, `numpy`) and R.
 
 ---
 
