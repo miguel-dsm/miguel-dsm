@@ -1,5 +1,5 @@
 # 📍 Navigation / Navegación
-[🇪🇸 Versión en Español](#-español) | [🇬🇧 English Version](#-english)
+[🇪🇸 Versión en Español](#-español) | [EN English Version](#-english)
 
 ---
 
@@ -35,7 +35,7 @@ He trabajado en proyectos de **Arquitectura de Bases de Datos** (SQL y NoSQL) y 
 ---
 
 <a name="-english"></a>
-# 🇬🇧 Hi! I'm a Mathematics & Statistics Senior Student 📊
+# 🔤 EN Hi! I'm a Mathematics & Statistics Senior Student 📊
 
 Welcome to my GitHub profile!
 
