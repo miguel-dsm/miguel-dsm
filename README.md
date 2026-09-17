@@ -18,7 +18,7 @@ He trabajado en proyectos de **Arquitectura de Bases de Datos** (SQL y NoSQL) y 
 ## 💻 Mis Proyectos
 
 * 📂 **[dbproject](https://github.com/miguel-dsm/dbproject):** Sistema de gestión de bases de datos relacionales (MySQL/Access) y no relacionales (MongoDB) integrado con un servidor Backend en Node.js y Express.
-* 🔮 **Próximamente:** Proyectos enfocados en aprendizaje automático, modelos predictivos y visualización con Python (`scikit-learn`, `pandas`, `numpy`) y R.
+* 🛌 **[proyectoairbnb] (https://github.com/miguel-dsm/proyectoairbnb):** Proyectos enfocado en aprendizaje automático, modelos predictivos y visualización con Python (`scikit-learn`, `pandas`, `numpy`): odelo de regresión (XGBoost) que predice el precio por noche de un alojamiento de Airbnb en Sevilla, combinando los datos de anuncios de Airbnb con la renta media por distrito publicada por el INE.
 
 ---
 
@@ -48,7 +48,7 @@ I have worked on **Database Systems** and currently I am actively building my po
 ## 💻 Projects
 
 * 📂 **[dbproject](https://github.com/miguel-dsm/dbproject):** A full-stack database management system integrating both Relational (SQL) and Non-Relational (NoSQL) databases powered by Node.js and Express.
-* 🔮 **Upcoming Projects:** End-to-end Machine Learning pipelines and statistical modeling repositories using Python (`scikit-learn`, `pandas`, `numpy`) and R.
+* 🛌 **[proyectoairbnb] ([https://github.com/miguel-dsm/proyectoairbnb](https://github.com/miguel-dsm/proyectoairbnb)):** Project focused on machine learning, predictive models, and visualization with Python (`scikit-learn`, `pandas`, `numpy`): regression model (XGBoost) that predicts the price per night of an Airbnb listing in Seville, combining Airbnb listing data with average district income published by the INE (National Statistics Institute of Spain).
 
 ---
 
